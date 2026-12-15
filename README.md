@@ -1,51 +1,50 @@
-# Beam and Ball: Analysis and Feedback Control
+# Nonlinear and Robust Control: Exam Solutions
 
-In this repository you can find the documentation of my **bachelor's thesis**
-in Computer and Electronic Engineering (Università degli Studi di Perugia,
-2025): the analysis and feedback control of a Beam and Ball system.
+In this repository you can find the documentation of my **Nonlinear and Robust
+Control** exam (Università degli Studi di Perugia, 2026): the solutions to the
+eight exercises developed during the exam session, plus an optional ninth
+exercise on H∞ control of a distillation column.
 
-> The thesis is written in Italian.
+> The documents are written in Italian.
 
 ## Download
 
-- [Thesis (compressed PDF)](doc/thesis.pdf): lightweight version, readable
-  directly on GitHub.
-- [Thesis (full-quality PDF)](https://github.com/gs0k/bachelor_thesis_beam_and_ball_control/releases/latest):
-  original version, available in the Releases section.
+| Document | Compressed (readable on GitHub) | Full quality |
+|----------|---------------------------------|--------------|
+| Exercises 1-8 | [PDF](doc/nonlinear_robust_control_exam.pdf) | [Releases](https://github.com/gs0k/nonlinear_robust_control_exam/releases/latest) |
+| Exercise 9 (H∞) | [PDF](doc/hinf_distillation_tower_exam.pdf) | [Releases](https://github.com/gs0k/nonlinear_robust_control_exam/releases/latest) |
 
-## The system
+## Exercises 1-8
 
-The Beam and Ball is a classic benchmark in control engineering: a ball rolls
-along a beam whose tilt angle is controlled by an actuator, and the goal is to
-regulate the position of the ball. The system is nonlinear and open-loop
-unstable, which makes it a good testbed for feedback control design.
+Each exercise follows the same structure: problem statement, theoretical
+background, step-by-step solution and numerical results.
 
-## What the thesis covers
+1. **Algebraic Riccati equation**: solution via the Hamiltonian matrix.
+2. **Linearized pendulum**: extended system definition, controller feasibility
+   check and synthesis of a dynamic controller.
+3. **Existence and uniqueness of solutions** of nonlinear equations, analysed
+   on the systems ẋ = x², ẋ = −x³ and ẋ = x³.
+4. **Mass-spring-damper system**: stability analysis of the linear model and of
+   three nonlinear variants.
+5. **Adaptive control**: known-parameter and unknown-parameter cases.
+6. **Satellite control**: stabilization via linear feedback, backstepping and
+   adaptive control.
+7. **Exponential stability analysis**: verification of the stability
+   properties, exponential profile and estimate of the region of attraction.
+8. **Planar RR manipulator**: trajectory tracking in joint and operational
+   space, gain tuning and adaptive trajectory tracking.
 
-- Modeling of the system and [linearization around the equilibrium point].
-- Analysis of the open-loop properties, such as [stability, controllability,
-  observability].
-- Design of feedback controllers: [e.g. PID, state feedback, LQR].
-- Simulation and [experimental validation on the real setup, if present].
+## Exercise 9: H∞ control of a distillation column
 
-## Results
-
-[One or two sentences with the main outcome, e.g. settling time, overshoot,
-or robustness to disturbances. Add a plot or a photo of the setup in
-`figures/` and show it here with `![Setup](figures/setup.jpg)`.]
-
-## Repository structure
-
-| Path | Description |
-|------|-------------|
-| [`doc/`](doc/) | Thesis document (compressed PDF) |
-| `src/` | [Matlab/Simulink models and scripts, if you add them] |
-| `figures/` | [Plots and pictures of the setup] |
+An optional exercise on robust control: design and simulation of an H∞
+controller for the Wood and Berry distillation column, a 2x2 MIMO system.
+[Add one line on the approach, e.g. mixed-sensitivity design, and on the main
+result.]
 
 ## Tools
 
-[Matlab / Simulink / Arduino IDE / ESP-IDF: only those you actually used]
+Matlab / Simulink, LaTeX
 
 ## Author
 
-[Your name], Università degli Studi di Perugia.
+[Your name], MSc student in [your course], Università degli Studi di Perugia.

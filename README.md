@@ -12,7 +12,7 @@ exercise on H∞ control of a distillation column.
 | Document | Compressed (readable on GitHub) | Full quality |
 |----------|---------------------------------|--------------|
 | Exercises 1-8 | [PDF](doc/nonlinear_robust_control_exam.pdf) | [Releases](https://github.com/gs0k/nonlinear_robust_control_exam/releases/latest) |
-| Exercise 9 (H∞) | [PDF](doc/hinf_distillation_tower_exam.pdf) | [Releases](https://github.com/gs0k/nonlinear_robust_control_exam/releases/latest) |
+| Exercise 9 (H∞) | [PDF](doc/hinf_distillation_tower_exam.pdf) | — |
 
 ## Exercises 1-8
 
@@ -38,8 +38,6 @@ background, step-by-step solution and numerical results.
 
 An optional exercise on robust control: design and simulation of an H∞
 controller for the Wood and Berry distillation column, a 2x2 MIMO system.
-[Add one line on the approach, e.g. mixed-sensitivity design, and on the main
-result.]
 
 ## Tools
 

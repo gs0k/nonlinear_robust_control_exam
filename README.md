@@ -42,7 +42,3 @@ controller for the Wood and Berry distillation column, a 2x2 MIMO system.
 ## Tools
 
 Matlab / Simulink, LaTeX
-
-## Author
-
-[Your name], MSc student in [your course], Università degli Studi di Perugia.
